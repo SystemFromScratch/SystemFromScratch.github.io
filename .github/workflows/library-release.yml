@@ -8,6 +8,12 @@ name: Website card
 #
 #   name: Website card
 #   on:
+#     # Releases created by the library's "Release" workflow. Such a release is
+#     # made with GITHUB_TOKEN, which does not start "release" workflows.
+#     workflow_run:
+#       workflows: [Release]
+#       types: [completed]
+#     # Releases created by hand on GitHub.
 #     release:
 #       types: [published]
 #     pull_request:
@@ -15,6 +21,7 @@ name: Website card
 #     workflow_dispatch:
 #   jobs:
 #     website:
+#       if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
 #       uses: SystemFromScratch/SystemFromScratch.github.io/.github/workflows/library-release.yml@main
 #       secrets:
 #         SITE_DISPATCH_TOKEN: ${{ secrets.SITE_DISPATCH_TOKEN }}
@@ -40,10 +47,12 @@ jobs:
   website:
     runs-on: ubuntu-latest
     steps:
+      # After the "Release" workflow: the commit of the release tag.
       - name: Check out the library
         uses: actions/checkout@v4
         with:
           path: library
+          ref: ${{ github.event_name == 'workflow_run' && github.event.workflow_run.head_sha || '' }}
 
       - name: Check out the website tools
         uses: actions/checkout@v4
@@ -66,17 +75,17 @@ jobs:
       # On a release an invalid site.yml does not stop the notification: the
       # website then shows the new version with the last valid description.
       - name: Validate ${{ inputs.site-path }}
-        continue-on-error: ${{ github.event_name == 'release' }}
+        continue-on-error: ${{ github.event_name != 'pull_request' }}
         run: node website/tools/validate-site.mjs "library/${{ inputs.site-path }}"
 
-      # Only for a published release. The website reads every library again, so
-      # the event carries no data; repo and tag are only shown in its log.
+      # Not for pull requests. The website reads every library again, so the
+      # event carries no data; repo and tag are only shown in its log.
       - name: Notify the website
-        if: github.event_name == 'release' || github.event_name == 'workflow_dispatch'
+        if: github.event_name != 'pull_request'
         env:
           GH_TOKEN: ${{ secrets.SITE_DISPATCH_TOKEN }}
           REPO: ${{ github.repository }}
-          TAG: ${{ github.ref_name }}
+          TAG: ${{ github.event.workflow_run.head_branch || github.ref_name }}
         run: |
           if [ -z "$GH_TOKEN" ]; then
             echo "::warning::SITE_DISPATCH_TOKEN is not set: the website picks up this release at its next daily run"

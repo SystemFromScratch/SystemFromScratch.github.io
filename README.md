@@ -4,14 +4,13 @@ Official corporate website repository for SystemFromScratch®.
 
 ## About
 
-SystemFromScratch® is a premium engineering consultancy specializing in:
+SystemFromScratch® is the company of Anton Vynohradov, an embedded software engineer who joins
+product teams on B2B contracts:
 
-- Embedded firmware
-- Hardware bring-up and integration (hardware design with partner engineers)
-- Cybersecurity engineering
-- MISRA compliance
-- CRA readiness
-- Certification-focused product development
+- Embedded firmware, drivers and RTOS
+- Bootloaders and OTA updates
+- Board bring-up (hardware design with partner engineers)
+- MISRA C:2012, tests and CI
 
 ## Website
 
@@ -31,7 +30,7 @@ This repository contains source files, documentation, branding assets, and deplo
 
 ```
 website/
-├── index.html              Home page (hero, problems, the seven layers / services, CRA, released libraries, selected work, about, contact)
+├── index.html              Home page (hero, problems, how I help, experience, process, open source, about, contact form)
 ├── robot.html              SmartManipulator-X case study (layers, signal path, architectures, Doppelstep, learning teaser, evidence)
 ├── learn.html              Free learning kit: Operator PC, Robot PC and Doppelstep, three levels, key ideas, further reading
 ├── projects.html           Full portfolio with category filters
@@ -39,7 +38,8 @@ website/
 └── assets/
     ├── css/
     │   ├── style.css       Site-wide styles and tokens
-    │   ├── pages.css       Home page layers and robot case study
+    │   ├── pages.css       Shared page components and robot case study
+    │   ├── home.css        Home page: help, experience, process, contact form
     │   └── learn.css       Learn page (learn.html)
     ├── img/
     │   └── robot/          Arm renders (from the BCN3D Moveo CAD), RViz2 and Doppelstep images
@@ -47,7 +47,8 @@ website/
         ├── projects.js     Portfolio and article data — edit this to add projects or articles
         ├── libraries.js    Generated: latest library releases and their site.yml (do not edit)
         ├── main.js         Navigation and project rendering
-        └── layers.js       Layer explorer and architecture switch (index.html, robot.html)
+        ├── layers.js       Layer explorer and architecture switch (robot.html)
+        └── contact.js      "Request a call" form (backend: contact-worker/)
 ```
 
 ## SEO
@@ -64,8 +65,8 @@ website/
 ## Adding a project
 
 Add an entry to `website/assets/js/projects.js`; it appears on the **Projects** page.
-The home page no longer renders project cards from this file: its library and
-selected-work cards are written in `index.html`, so `featured` and `homeSection`
+The home page no longer renders project cards from this file: its library
+cards are written in `index.html`, so `featured` and `homeSection`
 are kept only for a future home page section. `highlights` adds up to three
 measured numbers to the card, and `links` accepts `docs`, `manual`, `article`, `repo` and
 `demo`. Optionally set `image` to a photo path to replace the built-in illustration.
@@ -85,11 +86,16 @@ Setup for a library, token and `site.yml` format:
 
 Add an entry to `window.SFS_ARTICLES` in the same file. Articles appear on the
 **Articles** page, newest first in the order of the list. To feature one on the home
-page, add a card to the **Selected work** section of `index.html`.
+page, add a link to the **Open source** section of `index.html`.
 
-## Home page layers and robot case study
+## Contact form
 
-The seven layers on `index.html` and `robot.html` are plain HTML: each layer is a
+The home page form is handled by a Cloudflare Worker: see [contact-worker/README.md](contact-worker/README.md).
+Until it is connected, the form opens the visitor's email app.
+
+## Robot case study
+
+The seven layers on `robot.html` are plain HTML: each layer is a
 `.layer-tab` button plus a `.layer-panel`, and `layers.js` only switches between them
 (without JavaScript every panel is shown). On `robot.html` a panel's `data-img` picks
 the arm render and `data-parts` highlights the joints (`motor`), the controller

@@ -66,13 +66,13 @@
         <div>
           <span class="kicker">Case study · SmartManipulator-X</span>
           <h1>One robot arm.<br><span class="accent">Every layer engineered end to end.</span></h1>
-          <p class="lead">The robot’s software expects expensive proprietary servos. We are building stepper drives that speak their language, so low-cost motors and a 3D-printed arm can run the same software unchanged. In simulation, the ROBOTIS stack already runs unchanged and each drive already answers as a DYNAMIXEL servo; joining the two is the next step.</p>
+          <p class="lead">The robot’s software expects expensive proprietary servos. I’m building stepper drives that speak their language, so low-cost motors and a 3D-printed arm can run the same software unchanged. The ROBOTIS stack already runs unchanged in simulation, and one Doppelstep drive already turns a real stepper on the bench; joining the two is the next step.</p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#layers">Explore the layers <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
             <a class="btn btn-outline" href="/#contact">Talk about your product <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
           </div>
           <div class="hero-stats">
-            <div><strong>7</strong><span>layers, one point of contact</span></div>
+            <div><strong>7</strong><span>layers, from mechanics to quality</span></div>
             <div><strong>0</strong><span>lines changed in the ROBOTIS stack</span></div>
             <div><strong>6 + 1</strong><span>drives on one bus</span></div>
           </div>
@@ -106,7 +106,7 @@
               <text class="label" x="937" y="936" text-anchor="middle">Operator PC</text>
             </svg>
           </div>
-          <div class="stage-pills"><span>Wiring: <span data-arch-name>B · DYNAMIXEL bus</span></span><span>Pick a layer below to see what we built</span></div>
+          <div class="stage-pills"><span>Wiring: <span data-arch-name>B · DYNAMIXEL bus</span></span><span>Pick a layer below to see how it works</span></div>
         </div>
       </div>
     </section>
@@ -115,9 +115,9 @@
       <div class="container">
         <div class="section-head">
           <div>
-            <span class="eyebrow">Why “from scratch”</span>
-            <h2 class="section-title">Seven layers. Each one is a service you can hire.</h2>
-            <p class="section-intro">Most suppliers own one layer and hand you the integration problem. We work through the whole stack, so the parts fit the first time.</p>
+            <span class="eyebrow">How it is built</span>
+            <h2 class="section-title">Seven layers, one system.</h2>
+            <p class="section-intro">Each layer is a different engineering task. The labels show what already runs and what is still in progress.</p>
           </div>
         </div>
 
@@ -131,7 +131,7 @@
             <h3>Mechanics</h3>
             <div class="panel-block" style="border-top: 0; padding-top: 0">
               <span class="panel-label">Why it matters for your product</span>
-              <p class="for-you" style="color: var(--text)">We start from proven, low-cost hardware instead of locking you into one vendor’s expensive parts.</p>
+              <p class="for-you" style="color: var(--text)">Proven, low-cost hardware keeps a product independent of one vendor’s expensive parts.</p>
             </div>
             <div class="panel-block">
               <span class="panel-label muted">For your engineers</span>
@@ -142,14 +142,14 @@
               <span class="panel-label muted">See the work</span>
               <div class="link-list"><a href="https://github.com/BCN3D/BCN3D-Moveo" target="_blank" rel="noopener">BCN3D Moveo CAD ↗</a><a href="https://systemfromscratch.github.io/sfs-smartmanipulator-x-robot/" target="_blank" rel="noopener">Mechanical description ↗</a></div>
             </div>
-            <div class="service-line"><span>Service: <strong>Hardware design with partner engineers</strong></span><a href="/#contact">Need this layer? →</a></div>
+            <div class="service-line"><span>How I help: <strong>Hardware design with partners</strong></span><a href="/#contact">Talk about this →</a></div>
           </div>
           <div class="layer-panel" role="tabpanel" id="panel-elec" aria-labelledby="tab-elec" data-img="assets/img/robot/arm-dim.webp" data-parts="ctrl">
             <div class="panel-head"><span>LAYER 02</span><span class="badge badge-hw">Hardware in progress</span></div>
             <h3>Electronics</h3>
             <div class="panel-block" style="border-top: 0; padding-top: 0">
               <span class="panel-label">Why it matters for your product</span>
-              <p class="for-you" style="color: var(--text)">The first power-on of a new board is where schedules slip. We take the board from first boot to a working system.</p>
+              <p class="for-you" style="color: var(--text)">The first power-on of a new board is where schedules slip. I take the board from first boot to a working system.</p>
             </div>
             <div class="panel-block">
               <span class="panel-label muted">For your engineers</span>
@@ -160,10 +160,10 @@
               <span class="panel-label muted">See the work</span>
               <div class="link-list"><a href="https://systemfromscratch.github.io/sfs-smartmanipulator-x-robot/hardware/wiring/" target="_blank" rel="noopener">Wiring ↗</a><a href="https://systemfromscratch.github.io/sfs-smartmanipulator-x-robot/hardware/cm4-duino/" target="_blank" rel="noopener">CM4-Duino board ↗</a><a href="https://systemfromscratch.github.io/sfs-doppelstep/hardware-checklist/" target="_blank" rel="noopener">Doppelstep hardware checklist ↗</a></div>
             </div>
-            <div class="service-line"><span>Service: <strong>Hardware bring-up &amp; integration</strong></span><a href="/#contact">Need this layer? →</a></div>
+            <div class="service-line"><span>How I help: <strong>Board bring-up</strong></span><a href="/#contact">Talk about this →</a></div>
           </div>
           <div class="layer-panel" role="tabpanel" id="panel-fpga" aria-labelledby="tab-fpga" data-img="assets/img/robot/arm-dim.webp" data-parts="ctrl">
-            <div class="panel-head"><span>LAYER 03</span><span class="badge badge-sim">Runs in simulation</span></div>
+            <div class="panel-head"><span>LAYER 03</span><span class="badge badge-sim">Runs on the bench</span></div>
             <h3>Motor control &amp; drivers</h3>
             <div class="panel-block" style="border-top: 0; padding-top: 0">
               <span class="panel-label">Why it matters for your product</span>
@@ -178,7 +178,7 @@
               <span class="panel-label muted">See the work</span>
               <div class="link-list"><a href="https://systemfromscratch.github.io/sfs-doppelstep/architecture/" target="_blank" rel="noopener">Doppelstep architecture ↗</a><a href="https://systemfromscratch.github.io/sfs-doppelstep/protection/" target="_blank" rel="noopener">Protection ↗</a></div>
             </div>
-            <div class="service-line"><span>Service: <strong>BSP &amp; device drivers</strong></span><a href="/#contact">Need this layer? →</a></div>
+            <div class="service-line"><span>How I help: <strong>Drivers and protocols</strong></span><a href="/#contact">Talk about this →</a></div>
           </div>
           <div class="layer-panel" role="tabpanel" id="panel-os" aria-labelledby="tab-os" data-img="assets/img/robot/arm-dim.webp" data-parts="ctrl">
             <div class="panel-head"><span>LAYER 04</span><span class="badge badge-sim">Runs in simulation</span></div>
@@ -196,10 +196,10 @@
               <span class="panel-label muted">See the work</span>
               <div class="link-list"><a href="https://systemfromscratch.github.io/sfs-doppelstep/" target="_blank" rel="noopener">Doppelstep firmware ↗</a><a href="https://systemfromscratch.github.io/sfs-smartmanipulator-x-robot/robot-pc/cm4-duino/" target="_blank" rel="noopener">Robot PC on the CM4-Duino ↗</a></div>
             </div>
-            <div class="service-line"><span>Service: <strong>RTOS &amp; Embedded Linux</strong></span><a href="/#contact">Need this layer? →</a></div>
+            <div class="service-line"><span>How I help: <strong>RTOS</strong></span><a href="/#contact">Talk about this →</a></div>
           </div>
           <div class="layer-panel" role="tabpanel" id="panel-emul" aria-labelledby="tab-emul" data-img="assets/img/robot/arm-motors.webp" data-parts="motor ctrl">
-            <div class="panel-head"><span>LAYER 05</span><span class="badge badge-sim">Runs in simulation</span></div>
+            <div class="panel-head"><span>LAYER 05</span><span class="badge badge-sim">Runs on the bench</span></div>
             <h3>Servo emulation</h3>
             <div class="panel-block" style="border-top: 0; padding-top: 0">
               <span class="panel-label">Why it matters for your product</span>
@@ -214,7 +214,7 @@
               <span class="panel-label muted">See the work</span>
               <div class="link-list"><a href="https://antonvynohradov.github.io/DXL2-C/" target="_blank" rel="noopener">DXL2-C ↗</a><a href="https://antonvynohradov.github.io/DYNAMIXEL-X430-Control-Table-Emulator/" target="_blank" rel="noopener">X430 Control Table Emulator ↗</a><a href="https://systemfromscratch.github.io/sfs-doppelstep/" target="_blank" rel="noopener">Doppelstep ↗</a></div>
             </div>
-            <div class="service-line"><span>Service: <strong>Embedded software development</strong></span><a href="/#contact">Need this layer? →</a></div>
+            <div class="service-line"><span>How I help: <strong>Firmware</strong></span><a href="/#contact">Talk about this →</a></div>
           </div>
           <div class="layer-panel" role="tabpanel" id="panel-integ" aria-labelledby="tab-integ" data-img="assets/img/robot/arm-dim.webp" data-parts="pc">
             <div class="panel-head"><span>LAYER 06</span><span class="badge badge-sim">Runs in simulation</span></div>
@@ -232,25 +232,25 @@
               <span class="panel-label muted">See the work</span>
               <div class="link-list"><a href="https://systemfromscratch.github.io/sfs-smartmanipulator-x-robot/" target="_blank" rel="noopener">Robot PC docs ↗</a><a href="https://systemfromscratch.github.io/sfs-smartmanipulator-x-operator/" target="_blank" rel="noopener">Operator PC docs ↗</a><a href="https://systemfromscratch.github.io/sfs-smartmanipulator-x-operator/rviz/" target="_blank" rel="noopener">Planning in RViz2 ↗</a><a href="https://systemfromscratch.github.io/sfs-smartmanipulator-x-robot/status/" target="_blank" rel="noopener">Project status ↗</a></div>
             </div>
-            <div class="service-line"><span>Service: <strong>System integration</strong></span><a href="/#contact">Need this layer? →</a></div>
+            <div class="service-line"><span>How I help: <strong>Integration tests and CI</strong></span><a href="/#contact">Talk about this →</a></div>
           </div>
           <div class="layer-panel" role="tabpanel" id="panel-qual" aria-labelledby="tab-qual" data-img="assets/img/robot/arm-neutral.webp" data-parts="motor ctrl pc">
             <div class="panel-head"><span>LAYER 07</span><span class="badge badge-sim">Built into every library</span></div>
             <h3>Quality &amp; security</h3>
             <div class="panel-block" style="border-top: 0; padding-top: 0">
               <span class="panel-label">Why it matters for your product</span>
-              <p class="for-you" style="color: var(--text)">Security and code quality designed in from the start, so audits and EU Cyber Resilience Act conformity are not a last-minute patch.</p>
+              <p class="for-you" style="color: var(--text)">Security and code quality are designed in from the start, not patched in before the release.</p>
             </div>
             <div class="panel-block">
               <span class="panel-label muted">For your engineers</span>
               <p>MISRA C:2012 gate in CI, 100 % line and branch coverage, cross-checks against an independent Python twin.</p>
-              <ul class="chip-list"><li>MISRA C:2012</li><li>CI/CD</li><li>CRA</li></ul>
+              <ul class="chip-list"><li>MISRA C:2012</li><li>CI/CD</li><li>Signed firmware</li></ul>
             </div>
             <div class="panel-block">
               <span class="panel-label muted">See the work</span>
               <div class="link-list"><a href="https://antonvynohradov.github.io/Stepper-C/" target="_blank" rel="noopener">Stepper-C ↗</a><a href="https://antonvynohradov.github.io/Stepper-Lab/" target="_blank" rel="noopener">Stepper-Lab ↗</a><a href="https://systemfromscratch-articles.github.io/Stepper-C-Motor-Control-Library/" target="_blank" rel="noopener">Stepper-C: model to metal (article) ↗</a></div>
             </div>
-            <div class="service-line"><span>Service: <strong>Cybersecurity, CRA &amp; compliance</strong></span><a href="/#contact">Need this layer? →</a></div>
+            <div class="service-line"><span>How I help: <strong>MISRA C:2012, tests and CI</strong></span><a href="/#contact">Talk about this →</a></div>
           </div>
           </div>
         </div>
@@ -288,7 +288,7 @@
           <div>
             <span class="eyebrow">Architecture choices</span>
             <h2 class="section-title">The same arm, three ways to wire it.</h2>
-            <p class="section-intro">Choosing the architecture decides cost, wiring and how failures behave — long before code is written. We chose B. Switch an option and watch the wiring on the arm change.</p>
+            <p class="section-intro">Choosing the architecture decides cost, wiring and how failures behave — long before code is written. I chose B. Switch an option and watch the wiring on the arm change.</p>
           </div>
         </div>
 
@@ -376,11 +376,11 @@
               <span class="badge badge-hw" data-release="SystemFromScratch/sfs-doppelstep">v0.3.0 · Pre-release</span>
             </span>
             <h2>Doppelstep: a low-cost motor that behaves like a premium servo.</h2>
-            <p>A small motor-control board and an ordinary stepper motor, turned into a DYNAMIXEL smart servo by our firmware. Existing robot software, SDKs and tools talk to it without a single change — the same idea as the arm, shrunk into one joint.</p>
+            <p>A small motor-control board and an ordinary stepper motor, turned into a DYNAMIXEL smart servo by the Doppelstep firmware. Existing robot software, SDKs and tools talk to it without a single change — the same idea as the arm, shrunk into one joint.</p>
             <div class="mini-stats">
               <div><strong>20 kHz</strong><span>current control loop</span></div>
-              <div><strong>157</strong><span>automated tests per build</span></div>
-              <div><strong>75.5 KiB</strong><span>application flash</span></div>
+              <div><strong>258</strong><span>automated tests per build</span></div>
+              <div><strong>72.1 KiB</strong><span>application flash</span></div>
               <div><strong>Signed</strong><span>firmware updates over the bus</span></div>
             </div>
             <div class="dopp-links">
@@ -402,7 +402,7 @@
           <div class="status-card">
             <div>
               <span class="panel-label done-label">Done</span>
-              <ul class="done" style="margin-top: 10px"><li>Answers as a DYNAMIXEL XM430-W350 over Protocol 2.0, checked with DYNAMIXEL Wizard 2.0</li><li>Drives a real stepper (17HS19-2004S1) at 12 V and 24 V</li><li>Closed-loop current control; hardware comparators, self-test and overheating trip</li><li>Power-stage dead time measured on the board</li><li>157 automated tests on every build, on a simulated motor</li><li>Signed firmware (MCUboot), updates over the bus</li><li>Documentation website and PDF manual</li></ul>
+              <ul class="done" style="margin-top: 10px"><li>Answers as a DYNAMIXEL XM430-W350 over Protocol 2.0, checked with DYNAMIXEL Wizard 2.0</li><li>Drives a real stepper (17HS19-2004S1) at 12 V and 24 V</li><li>Closed-loop current control; hardware comparators, self-test and overheating trip</li><li>Power-stage dead time measured on the board</li><li>258 automated tests on every build, on a simulated motor</li><li>Signed firmware (MCUboot), updates over the bus</li><li>Documentation website and PDF manual</li></ul>
             </div>
             <div class="next-block">
               <span class="panel-label next-label">Next</span>
@@ -462,7 +462,7 @@
           <div><strong>1 command</strong><span>to start the Robot PC in simulation</span></div>
         </div>
         <div class="legend">
-          <span><i style="background: var(--success)"></i>Runs in simulation</span>
+          <span><i style="background: var(--success)"></i>Runs on the bench or in simulation</span>
           <span><i style="background: var(--warn)"></i>Hardware in progress</span>
           <span><i style="background: var(--accent)"></i>Design option, built on released libraries</span>
         </div>
@@ -479,10 +479,10 @@
       <div class="container">
         <div class="cta reveal">
           <div class="cta-text">
-            <h2>Your product has layers too.</h2>
-            <p>Tell us which ones keep you up at night. We start with a short call or a fixed-scope review of your current firmware.</p>
+            <h2>Let’s talk about your product.</h2>
+            <p>Tell me where your team needs help. We start with a 30-minute call.</p>
           </div>
-          <a class="btn btn-primary" href="mailto:contact@systemfromscratch.com?subject=Project%20inquiry">Get in touch <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          <a class="btn btn-primary" href="/#contact">Let’s talk <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         </div>
       </div>
     </section>
@@ -500,7 +500,7 @@
         </svg>
         <span class="brand-text"><strong>SYSTEM</strong><span>FROM SCRATCH</span></span>
           </a>
-          <p>Secure embedded systems and compliance-ready engineering — from concept to certification-ready product.</p>
+          <p>Embedded software engineering for product teams. B2B, based in Wrocław, Poland.</p>
         </div>
 
         <div class="footer-col">
@@ -516,15 +516,14 @@
         </div>
 
         <div class="footer-col">
-          <h4>Services</h4>
+          <h4>How I help</h4>
           <ul>
-            <li><a href="/#services">Hardware design with partners</a></li>
-            <li><a href="/#services">Hardware bring-up &amp; integration</a></li>
-            <li><a href="/#services">BSP &amp; device drivers</a></li>
-            <li><a href="/#services">RTOS &amp; Embedded Linux</a></li>
-            <li><a href="/#services">Embedded software development</a></li>
-            <li><a href="/#services">System integration</a></li>
-            <li><a href="/#cra">Cybersecurity, CRA &amp; compliance</a></li>
+            <li><a href="/#services">Firmware development</a></li>
+            <li><a href="/#services">RTOS</a></li>
+            <li><a href="/#services">Bootloaders and OTA</a></li>
+            <li><a href="/#services">Drivers and protocols</a></li>
+            <li><a href="/#services">Board bring-up</a></li>
+            <li><a href="/#services">MISRA, tests and CI</a></li>
           </ul>
         </div>
 
