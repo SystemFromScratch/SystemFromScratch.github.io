@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SystemFromScratch® | Senior Embedded Software Engineer, B2B in the EU</title>
+  <meta name="description" content="Senior embedded software engineer for your product team: firmware, drivers, RTOS, bootloaders and OTA updates. B2B, on-site in Wrocław or remote across the EU.">
+  <meta name="author" content="Anton Vynohradov">
+  <meta name="theme-color" content="#050b16">
+  <link rel="canonical" href="https://systemfromscratch.com/">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="SystemFromScratch® | Senior embedded engineer for your product team">
+  <meta property="og:description" content="Senior embedded software engineer for your product team: firmware, drivers, RTOS, bootloaders and OTA updates. B2B, on-site in Wrocław or remote across the EU.">
+  <meta property="og:url" content="https://systemfromscratch.com/">
+  <meta property="og:image" content="https://systemfromscratch.com/assets/img/logo.png">
+  <meta property="og:site_name" content="SystemFromScratch®">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="SystemFromScratch® | Senior embedded engineer for your product team">
+  <meta name="twitter:description" content="Senior embedded software engineer for your product team: firmware, drivers, RTOS, bootloaders and OTA updates. B2B, on-site in Wrocław or remote across the EU.">
+  <meta name="twitter:image" content="https://systemfromscratch.com/assets/img/logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/pages.css">
+  <link rel="stylesheet" href="assets/css/home.css">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "ProfessionalService",
+        "@id": "https://systemfromscratch.com/#organization",
+        "name": "SystemFromScratch",
+        "alternateName": "SystemFromScratch®",
+        "url": "https://systemfromscratch.com/",
+        "logo": "https://systemfromscratch.com/assets/img/logo.png",
+        "image": "https://systemfromscratch.com/assets/img/logo.png",
+        "description": "Senior embedded software engineer for your product team: firmware, drivers, RTOS, bootloaders and OTA updates. B2B, on-site in Wrocław or remote across the EU.",
+        "email": "contact@systemfromscratch.com",
+        "address": { "@type": "PostalAddress", "addressLocality": "Wrocław", "addressCountry": "PL" },
+        "areaServed": "European Union",
+        "founder": {
+          "@type": "Person",
+          "name": "Anton Vynohradov",
+          "jobTitle": "Senior embedded software engineer",
+          "sameAs": ["https://www.linkedin.com/in/vynohradov", "https://github.com/AntonVynohradov"]
+        },
+        "sameAs": ["https://github.com/SystemFromScratch", "https://www.linkedin.com/in/vynohradov"],
+        "knowsAbout": ["Embedded software", "Firmware development", "Embedded C", "ARM Cortex-M", "FreeRTOS", "ThreadX", "Zephyr RTOS", "Bootloaders", "OTA firmware updates", "AUTOSAR", "Device drivers", "CAN bus", "ISO-TP", "RS-485", "MISRA C:2012", "MCUboot"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://systemfromscratch.com/#website",
+        "url": "https://systemfromscratch.com/",
+        "name": "SystemFromScratch",
+        "inLanguage": "en",
+        "publisher": { "@id": "https://systemfromscratch.com/#organization" }
+      }
+    ]
+  }
+  </script>
+</head>
+<body id="top">
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="#top" aria-label="SystemFromScratch® home">
+        <svg class="brand-mark" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <rect x="9" y="9" width="22" height="22" rx="3"/>
+          <rect x="14.5" y="14.5" width="11" height="11" rx="1.5"/>
+          <path d="M14 9V4M20 9V4M26 9V4M14 36v-5M20 36v-5M26 36v-5M9 14H4M9 20H4M9 26H4M36 14h-5M36 20h-5M36 26h-5"/>
+        </svg>
+        <span class="brand-text"><strong>SYSTEM</strong><span>FROM SCRATCH</span></span>
+      </a>
+
+      <nav class="nav" id="site-nav" aria-label="Main">
+        <a href="#top" class="active">Home</a>
+        <a href="#services">How I help</a>
+        <a href="#experience">Experience</a>
+        <a href="#process">How we work</a>
+        <a href="#evidence">Open source</a>
+        <a href="projects.html">Projects</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button class="nav-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Toggle navigation">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ================= Hero ================= -->
+    <section class="story-hero">
+      <div class="container">
+        <div>
+          <span class="kicker">Embedded software engineer · B2B · EU</span>
+          <h1>Senior embedded engineer for your <span class="accent">product team.</span></h1>
+          <p class="lead">I join your team on a B2B contract, full-time or for a defined project, and take ownership of firmware: drivers, RTOS, bootloaders and OTA updates.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#contact">Let’s talk <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn btn-outline" href="#evidence">See my code <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+          <ul class="hero-facts"><li>Zephyr RTOS contributor</li><li>On-site in Wrocław</li><li>Remote across the EU, with agreed office visits</li><li>EU VAT registered</li></ul>
+        </div>
+        <div class="stage"><svg class="layer-stack" viewBox="60 70 640 460" role="img" aria-label="Areas I work in, from board bring-up at the bottom through drivers, bootloader, RTOS and protocols to tests and MISRA at the top"><g><polygon class="ls-side" points="90,440 260,502 260,514 90,452"/><polygon class="ls-side2" points="260,502 430,440 430,452 260,514"/><polygon class="ls-top" points="260,378 430,440 260,502 90,440"/><path class="ls-tick" d="M434 440H466"/><text x="474" y="446" style="font-size:19px">Board bring-up</text></g><g><polygon class="ls-side" points="90,382 260,444 260,456 90,394"/><polygon class="ls-side2" points="260,444 430,382 430,394 260,456"/><polygon class="ls-top" points="260,320 430,382 260,444 90,382"/><path class="ls-tick" d="M434 382H466"/><text x="474" y="388" style="font-size:19px">Drivers</text></g><g class="is-on"><polygon class="ls-side" points="90,324 260,386 260,398 90,336"/><polygon class="ls-side2" points="260,386 430,324 430,336 260,398"/><polygon class="ls-top" points="260,262 430,324 260,386 90,324"/><path class="ls-tick" d="M434 324H466"/><text x="474" y="330" style="font-size:19px">Bootloader &amp; OTA</text></g><g><polygon class="ls-side" points="90,266 260,328 260,340 90,278"/><polygon class="ls-side2" points="260,328 430,266 430,278 260,340"/><polygon class="ls-top" points="260,204 430,266 260,328 90,266"/><path class="ls-tick" d="M434 266H466"/><text x="474" y="272" style="font-size:19px">RTOS</text></g><g><polygon class="ls-side" points="90,208 260,270 260,282 90,220"/><polygon class="ls-side2" points="260,270 430,208 430,220 260,282"/><polygon class="ls-top" points="260,146 430,208 260,270 90,208"/><path class="ls-tick" d="M434 208H466"/><text x="474" y="214" style="font-size:19px">Protocols</text></g><g><polygon class="ls-side" points="90,150 260,212 260,224 90,162"/><polygon class="ls-side2" points="260,212 430,150 430,162 260,224"/><polygon class="ls-top" points="260,88 430,150 260,212 90,150"/><path class="ls-tick" d="M434 150H466"/><text x="474" y="156" style="font-size:19px">Tests &amp; MISRA</text></g></svg></div>
+      </div>
+    </section>
+
+    <section class="proof">
+      <div class="container">
+        <div class="proof-strip">
+          <div><strong>15 years</strong><span>in electronics and embedded systems</span></div>
+          <div><strong>5 libraries</strong><span>in C, released in 2026, open to audit</span></div>
+          <div><strong>0</strong><span>MISRA C:2012 violations (Cppcheck, in CI)</span></div>
+          <div><strong>100 %</strong><span>line and branch coverage in every library</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Problems ================= -->
+    <section class="section" id="problems">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">When teams call me</span>
+            <h2 class="section-title">Does one of these sound familiar?</h2>
+          </div>
+        </div>
+        <div class="problems-grid">
+          <article class="card problem-card reveal"><h3>“The board is ready. The firmware isn’t.”</h3><p>I bring the board up, write the drivers and get your application running, working directly with your hardware engineers.</p></article>
+          <article class="card problem-card reveal"><h3>“We’re one firmware engineer short.”</h3><p>I work in your repository, your process and your tools, so you add experience without a permanent hire.</p></article>
+          <article class="card problem-card reveal"><h3>“We can’t update devices in the field.”</h3><p>I design bootloaders and OTA updates so that a new release doesn’t mean a service visit.</p></article>
+          <article class="card problem-card reveal"><h3>“It works, but nobody dares to touch the code.”</h3><p>I review the code, add tests and static analysis, and make it safe to change again.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= How I help ================= -->
+    <section class="section section-alt" id="services">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">How I help</span>
+            <h2 class="section-title">Firmware work I take off your team’s plate.</h2>
+          </div>
+        </div>
+        <div class="help-grid">
+          <article class="card help-card reveal"><h3>Firmware</h3><p>Production embedded C, from bare metal to multi-task applications.</p><ul class="chip-list"><li>ARM Cortex-M</li><li>8-bit MCUs</li><li>STM32</li><li>Microchip</li><li>NXP</li><li>TI</li></ul></article>
+          <article class="card help-card reveal"><h3>RTOS</h3><p>Task design and scheduling for time-critical work, or bare metal when that is enough.</p><ul class="chip-list"><li>FreeRTOS</li><li>ThreadX</li><li>Zephyr</li></ul></article>
+          <article class="card help-card reveal"><h3>Bootloaders and OTA</h3><p>Update design for devices already in the field, with secure bootloaders and signed images.</p><ul class="chip-list"><li>OTA</li><li>MCUboot</li><li>Secure bootloader</li></ul></article>
+          <article class="card help-card reveal"><h3>Drivers and protocols</h3><p>Low-level drivers and reliable communication between devices.</p><ul class="chip-list"><li>AUTOSAR CDD</li><li>CAN</li><li>ISO-TP</li><li>RS-485</li><li>UART</li></ul></article>
+          <article class="card help-card reveal"><h3>Board bring-up</h3><p>Schematic review, first boot and debugging on real hardware, next to your hardware team.</p><ul class="chip-list"><li>Schematic review</li><li>First boot</li><li>Prototypes</li></ul></article>
+          <article class="card help-card reveal"><h3>Quality</h3><p>Code your team can test, build and maintain after the contract ends.</p><ul class="chip-list"><li>MISRA C:2012</li><li>Unit tests</li><li>CI</li><li>Docker</li></ul></article>
+        </div>
+        <p class="section-note">Need hardware design as well? I bring in specialist partners when the project calls for it.</p>
+      </div>
+    </section>
+
+    <!-- ================= Experience ================= -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Selected experience</span>
+            <h2 class="section-title">Commercial work, in production.</h2>
+          </div>
+        </div>
+        <div class="exp-grid">
+          <article class="card exp-card reveal"><span class="sector">Home appliances · Diehl Controls</span><h3>Firmware and field updates</h3><p>Production firmware for ARM microcontrollers in safety-related systems (IEC 60730 Class B). I designed the bootloader and OTA update mechanism, so deployed devices are easier to update and maintain.</p><ul class="chip-list"><li>ARM</li><li>RTOS</li><li>Bootloader</li><li>OTA</li></ul></article>
+          <article class="card exp-card reveal"><span class="sector">Multiple product lines · Bavariamatic</span><h3>Shared firmware and reliable builds</h3><p>Firmware for ARM and 8-bit MCUs with core components reused across products. I set up CI pipelines and Docker build environments, so every developer gets the same, repeatable build.</p><ul class="chip-list"><li>Embedded C</li><li>Secure bootloader</li><li>CI</li><li>Docker</li></ul></article>
+          <article class="card exp-card reveal"><span class="sector">Automotive · Schaeffler</span><h3>AUTOSAR in a large organisation</h3><p>Application-layer features and Complex Device Drivers for production platforms, developed under the V-model in a large, multi-team organisation.</p><ul class="chip-list"><li>AUTOSAR</li><li>CDD</li><li>V-model</li></ul></article>
+          <article class="card exp-card reveal"><span class="sector">Industrial and HMI devices · FastLogic</span><h3>From prototype to production</h3><p>Prototype bring-up, drivers, RTOS setup and TouchGFX interfaces. I coordinated a small engineering team from first prototype to production.</p><ul class="chip-list"><li>ARM</li><li>RTOS</li><li>TouchGFX</li><li>Bring-up</li></ul></article>
+        </div>
+        <p class="section-note">Project details are covered by NDA. I can discuss my role and technical approach on a call.</p>
+      </div>
+    </section>
+
+    <!-- ================= Process ================= -->
+    <section class="section section-alt" id="process">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">How we work together</span>
+            <h2 class="section-title">It starts with a conversation.</h2>
+          </div>
+        </div>
+        <ol class="process">
+          <li><h3>Talk</h3><p>A 30-minute call in Microsoft Teams about your product, your team and the gap.</p></li>
+          <li><h3>Agree the scope</h3><p>A B2B contract, full-time or for a defined project.</p></li>
+          <li><h3>Onboard</h3><p>I set up your build, read the code and take a first small task.</p></li>
+          <li><h3>Deliver</h3><p>Regular, reviewed and tested changes in your repository.</p></li>
+          <li><h3>Hand over</h3><p>Documentation and knowledge stay with your team.</p></li>
+        </ol>
+        <div class="terms">
+          <div><h3>Timing and capacity</h3><p>We agree the start date on the call. If your project needs more capacity than I have, I can look for the right engineer and bring them in, always with your agreement.</p></div>
+          <div><h3>Where I work</h3><p>On-site in Wrocław. Anywhere else in the EU, remotely with office visits at agreed times.</p></div>
+          <div><h3>Companies and recruiters</h3><p>I work directly with product companies and through recruitment partners, and invoice from my own EU-registered company with an active EU VAT number.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Open source ================= -->
+    <section class="section" id="evidence">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Open source</span>
+            <h2 class="section-title">Check my code before you call.</h2>
+            <p class="section-intro">Each library ships with its MISRA report, test coverage and a PDF manual. I work with modern tools, AI assistants included: I review and approve every line, and CI checks the tests, coverage and MISRA rules.</p>
+          </div>
+          <a class="link-arrow" href="projects.html">All projects <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+        <a class="card link-card upstream-card reveal" href="https://github.com/zephyrproject-rtos/zephyr/commit/b13525f01bff2f194ef945aed2e13a9d9de2a501" target="_blank" rel="noopener">
+          <span class="meta is-stable">Merged upstream · Zephyr 4.5</span>
+          <h3>Zephyr RTOS: Microchip SmartFusion2 support ↗</h3>
+          <p>I added the SoC (Cortex-M3), its clock driver and two boards to the main branch of Zephyr, and I’m listed there as a collaborator for the platform.</p>
+        </a>
+        <div class="lib-grid home-libs">
+          <a class="card link-card reveal" href="https://antonvynohradov.github.io/isotp-c/" target="_blank" rel="noopener">
+            <span class="meta is-stable" data-release="AntonVynohradov/isotp-c">v2.0.1 · Stable</span>
+            <h3>ISOTP-C ↗</h3>
+            <p>Long messages over CAN for vehicle diagnostics and firmware updates. Started as a fork, rewritten in version 2.</p>
+          </a>
+          <a class="card link-card reveal" href="https://antonvynohradov.github.io/Baton-C/" target="_blank" rel="noopener">
+            <span class="meta is-stable" data-release="AntonVynohradov/Baton-C">v1.0.0 · Stable</span>
+            <h3>Baton-C ↗</h3>
+            <p>Several microcontrollers on one wire: events arrive exactly once and in order, and any loss is reported.</p>
+          </a>
+          <a class="card link-card reveal" href="https://antonvynohradov.github.io/Stepper-C/" target="_blank" rel="noopener">
+            <span class="meta is-stable" data-release="AntonVynohradov/Stepper-C">v1.5.0 · Stable</span>
+            <h3>Stepper-C ↗</h3>
+            <p>Closed-loop current control for stepper motors. It turns the real motor in Doppelstep.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= Robot arm: three open projects ================= -->
+    <section class="section section-alt" id="work">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">A larger system</span>
+            <h2 class="section-title">From motor current to motion planning.</h2>
+            <p class="section-intro">SmartManipulator-X is a robot arm made of three open-source projects I’m building alongside client work. The labels show what already runs.</p>
+          </div>
+        </div>
+        <div class="kit">
+          <a class="kit-stage" href="robot.html" aria-label="Robot arm case study"><img src="assets/img/robot/arm-neutral.webp" width="1100" height="1000" alt="SmartManipulator-X robot arm rendered from the BCN3D Moveo CAD model" loading="lazy"></a>
+          <div class="kit-list">
+            <article>
+              <div class="kit-head"><h3>Doppelstep, the motor drive</h3><span class="badge badge-sim">Turns a real motor on the bench</span></div>
+              <p>Zephyr firmware that makes an STM32 board and a low-cost stepper answer like a DYNAMIXEL smart servo. 20 kHz current loop, signed firmware updates with MCUboot.</p>
+              <a href="https://systemfromscratch.github.io/sfs-doppelstep/" target="_blank" rel="noopener">Doppelstep docs ↗</a>
+            </article>
+            <article>
+              <div class="kit-head"><h3>Robot PC, the controller</h3><span class="badge badge-sim">Runs in simulation</span></div>
+              <p>The unchanged ROBOTIS software on ROS 2, in Docker, built for a Raspberry Pi CM4.</p>
+              <a href="https://systemfromscratch.github.io/sfs-smartmanipulator-x-robot/" target="_blank" rel="noopener">Robot PC docs ↗</a>
+            </article>
+            <article>
+              <div class="kit-head"><h3>Operator PC, the planner</h3><span class="badge badge-sim">Runs in simulation</span></div>
+              <p>Motion planning in MoveIt 2 and RViz2. It sends trajectories to the Robot PC over the network.</p>
+              <a href="https://systemfromscratch.github.io/sfs-smartmanipulator-x-operator/" target="_blank" rel="noopener">Operator PC docs ↗</a>
+            </article>
+            <div class="kit-actions"><a class="btn btn-primary btn-sm" href="robot.html">See the case study <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><span class="badge badge-hw">Next: the drives on the real arm</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= About ================= -->
+    <section class="section" id="about">
+      <div class="container about-contact">
+        <div>
+          <span class="eyebrow">About</span>
+          <h2>Comfortable on both sides of the board.</h2>
+          <p>I’m <strong>Anton Vynohradov</strong>, an embedded software engineer based in Wrocław, Poland. I started in electronics in 2011, designing schematics and assembling prototypes, and moved from there into firmware. I can read the schematic, find the fault and fix the code.</p>
+          <p>SystemFromScratch® is my company. Alongside client work I build open-source embedded components that I plan to grow into a product line. I’m currently extending my work into modern C++ and Linux application development.</p>
+        </div>
+        <dl class="facts">
+          <div><dt>Contract</dt><dd>B2B, full-time or project</dd></div>
+          <div><dt>Languages</dt><dd>English, Polish, Ukrainian, Russian</dd></div>
+          <div><dt>Education</dt><dd>BSc in Engineering, Automation and Control of Robotics, Lodz University of Technology</dd></div>
+          <div><dt>Profiles</dt><dd><a href="https://www.linkedin.com/in/vynohradov" target="_blank" rel="noopener">LinkedIn ↗</a> &nbsp; <a href="https://github.com/AntonVynohradov" target="_blank" rel="noopener">GitHub ↗</a></dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- ================= Contact ================= -->
+    <section class="section section-alt" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-text">
+          <span class="eyebrow">Contact</span>
+          <h2>Let’s talk about your product.</h2>
+          <p>Half an hour of conversation tells us both more than a long email thread. You’ll speak with me, the engineer, not a salesperson.</p>
+          <p>Send a short request. If it’s a fit, I’ll reply with a personal link to book a Microsoft Teams call.</p>
+          <div class="row">
+            <a href="mailto:contact@systemfromscratch.com">contact@systemfromscratch.com</a>
+          </div>
+        </div>
+        <form class="call-form" data-call-form data-endpoint="" data-sitekey="" action="mailto:contact@systemfromscratch.com" method="post" enctype="text/plain">
+          <div><label for="cf-name">Name</label><input id="cf-name" name="name" autocomplete="name" maxlength="100" required></div>
+          <div><label for="cf-company">Company</label><input id="cf-company" name="company" autocomplete="organization" maxlength="120" required></div>
+          <div><label for="cf-email">Work email</label><input id="cf-email" name="email" type="email" autocomplete="email" maxlength="200" required></div>
+          <div><label for="cf-country">Country</label><select id="cf-country" name="country" required><option value="">Choose a country</option><option value="AT">Austria</option><option value="BE">Belgium</option><option value="BG">Bulgaria</option><option value="HR">Croatia</option><option value="CY">Cyprus</option><option value="CZ">Czechia</option><option value="DK">Denmark</option><option value="EE">Estonia</option><option value="FI">Finland</option><option value="FR">France</option><option value="DE">Germany</option><option value="GR">Greece</option><option value="HU">Hungary</option><option value="IS">Iceland</option><option value="IE">Ireland</option><option value="IT">Italy</option><option value="LV">Latvia</option><option value="LI">Liechtenstein</option><option value="LT">Lithuania</option><option value="LU">Luxembourg</option><option value="MT">Malta</option><option value="NL">Netherlands</option><option value="NO">Norway</option><option value="PL">Poland</option><option value="PT">Portugal</option><option value="RO">Romania</option><option value="SK">Slovakia</option><option value="SI">Slovenia</option><option value="ES">Spain</option><option value="SE">Sweden</option><option value="CH">Switzerland</option><option value="GB">United Kingdom</option><option value="XX">Other country</option></select></div>
+          <div><label for="cf-role">I’m a</label><select id="cf-role" name="role" required><option value="">Choose one</option><option>Product company</option><option>Recruiter</option><option>Other</option></select></div>
+          <div><label for="cf-work">Type of work</label><select id="cf-work" name="work" required><option value="">Choose one</option><option>Full-time B2B</option><option>Defined project</option><option>Not sure yet</option></select></div>
+          <div class="wide"><label for="cf-start">Planned start (optional)</label><input id="cf-start" name="start" maxlength="100"></div>
+          <div class="wide"><label for="cf-message">What do you need help with?</label><textarea id="cf-message" name="message" maxlength="3000" placeholder="Product, MCU or platform, and the gap in your team" required></textarea></div>
+          <div class="trap" aria-hidden="true"><label for="cf-website">Leave this empty</label><input id="cf-website" name="website" tabindex="-1" autocomplete="off"></div>
+          <div class="wide" data-turnstile></div>
+          <div class="wide"><button class="btn btn-primary" type="submit">Request a call <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button></div>
+          <p class="form-status wide" data-form-status role="status"></p>
+          <p class="form-note wide"><span data-email-mode>The button opens your email app with the request filled in. </span>I use these details only to reply to your request.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="/" aria-label="SystemFromScratch® home">
+            <svg class="brand-mark" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
+          <rect x="9" y="9" width="22" height="22" rx="3"/>
+          <rect x="14.5" y="14.5" width="11" height="11" rx="1.5"/>
+          <path d="M14 9V4M20 9V4M26 9V4M14 36v-5M20 36v-5M26 36v-5M9 14H4M9 20H4M9 26H4M36 14h-5M36 20h-5M36 26h-5"/>
+        </svg>
+        <span class="brand-text"><strong>SYSTEM</strong><span>FROM SCRATCH</span></span>
+          </a>
+          <p>Embedded software engineering for product teams. B2B, based in Wrocław, Poland.</p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Company</h4>
+          <ul>
+            <li><a href="/#about">About</a></li>
+            <li><a href="robot.html">Robot case study</a></li>
+            <li><a href="learn.html">Learn robotics</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="articles.html">Articles</a></li>
+            <li><a href="/#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>How I help</h4>
+          <ul>
+            <li><a href="/#services">Firmware development</a></li>
+            <li><a href="/#services">RTOS</a></li>
+            <li><a href="/#services">Bootloaders and OTA</a></li>
+            <li><a href="/#services">Drivers and protocols</a></li>
+            <li><a href="/#services">Board bring-up</a></li>
+            <li><a href="/#services">MISRA, tests and CI</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Resources</h4>
+          <ul>
+            <li><a href="https://antonvynohradov.github.io/Baton-C/" target="_blank" rel="noopener">Baton-C docs</a></li>
+            <li><a href="https://antonvynohradov.github.io/isotp-c/" target="_blank" rel="noopener">ISOTP-C docs</a></li>
+            <li><a href="https://antonvynohradov.github.io/DXL2-C/" target="_blank" rel="noopener">DXL2-C docs</a></li>
+            <li><a href="https://antonvynohradov.github.io/Stepper-C/" target="_blank" rel="noopener">Stepper-C docs</a></li>
+            <li><a href="https://antonvynohradov.github.io/Stepper-Lab/" target="_blank" rel="noopener">Stepper-Lab docs</a></li>
+            <li><a href="https://systemfromscratch.github.io/sfs-doppelstep/" target="_blank" rel="noopener">Doppelstep docs</a></li>
+            <li><a href="https://systemfromscratch.github.io/sfs-smartmanipulator-x-robot/" target="_blank" rel="noopener">SmartManipulator-X docs</a></li>
+            <li><a href="https://systemfromscratch.github.io/sfs-smartmanipulator-x-operator/" target="_blank" rel="noopener">Operator PC docs</a></li>
+            <li><a href="https://systemfromscratch-articles.github.io/Stepper-C-Motor-Control-Library/" target="_blank" rel="noopener">Article: Stepper-C from model to metal</a></li>
+            <li><a href="https://systemfromscratch-articles.github.io/Baton-C-One-wire-many-MCUs-no-lost-messages/" target="_blank" rel="noopener">Article: Baton-C on Zephyr</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Follow</h4>
+          <ul>
+            <li><a href="https://github.com/SystemFromScratch" target="_blank" rel="noopener">GitHub · Company</a></li>
+            <li><a href="https://github.com/AntonVynohradov" target="_blank" rel="noopener">GitHub · Anton</a></li>
+            <li><a href="https://www.linkedin.com/in/vynohradov" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a href="mailto:contact@systemfromscratch.com">Email</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> SystemFromScratch®. All rights reserved.</span>
+        <span>SystemFromScratch® is a registered trademark.</span>
+        <span class="footer-tm">STM32 is a registered trademark of STMicroelectronics International N.V.; ROBOTIS and DYNAMIXEL are trademarks of ROBOTIS Co., Ltd.; SmartFusion2 is a trademark of Microchip Technology Inc.; Zephyr is a trademark of The Linux Foundation. Other names are trademarks of their respective owners. SystemFromScratch® is not affiliated with or endorsed by them.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+  <script src="assets/js/contact.js"></script>
+</body>
+</html>
